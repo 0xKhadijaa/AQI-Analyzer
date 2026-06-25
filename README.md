@@ -16,7 +16,7 @@ This project was developed to demonstrate the working of multiple supervised Mac
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 ### Programming Language
 
@@ -47,7 +47,7 @@ This project was developed to demonstrate the working of multiple supervised Mac
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 The dataset contains environmental measurements collected from multiple monitoring stations, including pollutant concentration levels and corresponding AQI classifications. It was downloaded from the Kaggle. It is also pushed in this repository.
 
@@ -66,7 +66,7 @@ The dataset contains more than 10,000 samples used for training and evaluation.
 
 ---
 
-## 🔄 Project Workflow
+## Project Workflow
 
 ### 1. Data Collection
 
@@ -110,11 +110,11 @@ Models were evaluated using:
 
 ---
 
-## 📈 Results
+## Results
 
 ### Best Performing Model
 
-🏆 XGBoost Classifier
+ XGBoost Classifier
 
 ### Performance Metrics
 
@@ -127,7 +127,7 @@ The XGBoost model outperformed traditional machine learning algorithms and demon
 
 ---
 
-## 📉 Feature Importance Analysis
+## Feature Importance Analysis
 
 Feature importance analysis was performed using XGBoost to identify the pollutants with the highest impact on air quality prediction.
 
@@ -151,7 +151,7 @@ A user-friendly GUI was developed using Tkinter, allowing users to:
 
 ---
 
-## 🚀 Installation
+## Installation
 
 Clone the repository:
 
